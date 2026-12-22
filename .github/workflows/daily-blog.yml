@@ -1,0 +1,33 @@
+name: Daily SEO Blog Publisher (1 Post / Day — 8 AM NPT)
+
+on:
+  schedule:
+    # Daily ~08:00 AM Nepal Time (UTC+5:45)
+    - cron: "25 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-daily-blog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate and publish 1 new SEO blog post
+        run: python3 scripts/publish_daily_blog.py
+
+      - name: Commit and push new daily blog post
+        run: |
+          git config user.name "SEO Blog Automation Bot"
+          git config user.email "seo-bot@users.noreply.github.com"
+          git add blogs/ README.md published_log.json
+          git diff --cached --quiet || git commit -m "content: publish daily SEO blog guide ($(date -u +%Y-%m-%d))"
+          git push

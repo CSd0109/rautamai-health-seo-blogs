@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-22",
+  "site": "health.rautamaimun.gov.np",
+  "profile": {
+    "slug": "health-rautamaimun-gov-np",
+    "brand": "Rautamai Rural Municipality Health Section",
+    "niche": "Municipal Public Health Services & Citizen Health Information",
+    "tone": "Official, accessible citizen-friendly public health guidance",
+    "cta": "Visit your nearest Rautamai ward health post or municipal health office for free public health services.",
+    "eeat_note": "Keep public health guidance accurate, clear, and aligned with Ministry of Health and Population Nepal."
+  },
+  "blogs": [
+    {
+      "Priority": "P2 MEDIUM",
+      "Site": "health.rautamaimun.gov.np",
+      "Primary Keyword": "rautamai rural municipality",
+      "Secondary Keywords": "rautamai",
+      "Suggested Blog Title": "Rautamai Rural Municipality: Public Health Services, Ward Facilities & Citizen Guide",
+      "Suggested URL Slug": "/blog/rautamai-rural-municipality-guide",
+      "Meta Description": "Looking for rautamai rural municipality? Read our complete 2026 Nepal guide covering key features, tips, FAQs, and trusted options from Rautamai Rural Muni",
+      "Internal Link Target (Money Page)": "https://health.rautamaimun.gov.np/",
+      "Cluster Impressions (28d)": 124,
+      "Current Best Pos": 1.0,
+      "Est. Click Uplift/Mo": 11,
+      "Content Angle & Structure": "1,200+ word guide: Intro -> Comparison/Steps Table -> Nepal Tips -> Internal CTA link to Target Page -> 5 FAQs + FAQPage JSON-LD. (Keep public health guidance accurate, clear, and aligned with Ministry of Health and Population Nepal.)",
+      "Status": "READY TO PUBLISH"
+    },
+    {
+      "Priority": "P2 GROWTH",
+      "Site": "health.rautamaimun.gov.np",
+      "Primary Keyword": "rautamai rural municipality health services",
+      "Secondary Keywords": "",
+      "Suggested Blog Title": "Rautamai Rural Municipality Health Services: Public Health Services, Ward Facilities & Citizen Guide",
+      "Suggested URL Slug": "/blog/rautamai-rural-municipality-health-services",
+      "Meta Description": "Looking for rautamai rural municipality health services? Read our complete 2026 Nepal guide covering key features, tips, FAQs, and trusted options from Rau",
+      "Internal Link Target (Money Page)": "https://health.rautamaimun.gov.np/services",
+      "Cluster Impressions (28d)": 0,
+      "Current Best Pos": "",
+      "Est. Click Uplift/Mo": 20,
+      "Content Angle & Structure": "Foundational topical authority blog (1,000+ words) with internal links to https://health.rautamaimun.gov.np/services + FAQPage Schema. (Keep public health guidance accurate, clear, and aligned with Ministry of Health and Population Nepal.)",
+      "Status": "IDEA / GROWTH"
+    },
+    {
+      "Priority": "P2 GROWTH",
+      "Site": "health.rautamaimun.gov.np",
+      "Primary Keyword": "rautamai health institutions and ward health posts",
+      "Secondary Keywords": "",
+      "Suggested Blog Title": "Rautamai Health Institutions And Ward Health Posts: Public Health Services, Ward Facilities & Citizen Guide",
+      "Suggested URL Slug": "/blog/rautamai-health-institutions-and-ward-health-posts",
+      "Meta Description": "Looking for rautamai health institutions and ward health posts? Read our complete 2026 Nepal guide covering key features, tips, FAQs, and trusted options f",
+      "Internal Link Target (Money Page)": "https://health.rautamaimun.gov.np/health-institutions",
+      "Cluster Impressions (28d)": 0,
+      "Current Best Pos": "",
+      "Est. Click Uplift/Mo": 20,
+      "Content Angle & Structure": "Foundational topical authority blog (1,000+ words) with internal links to https://health.rautamaimun.gov.np/health-institutions + FAQPage Schema. (Keep public health guidance accurate, clear, and aligned with Ministry of Health and Population Nepal.)",
+      "Status": "IDEA / GROWTH"
+    },
+    {
+      "Priority": "P2 GROWTH",
+      "Site": "health.rautamaimun.gov.np",
+      "Primary Keyword": "maternal and child immunization schedule nepal",
+      "Secondary Keywords": "",
+      "Suggested Blog Title": "Maternal And Child Immunization Schedule Nepal: Public Health Services, Ward Facilities & Citizen Guide",
+      "Suggested URL Slug": "/blog/maternal-and-child-immunization-schedule-nepal",
+      "Meta Description": "Looking for maternal and child immunization schedule nepal? Read our complete 2026 Nepal guide covering key features, tips, FAQs, and trusted options from ",
+      "Internal Link Target (Money Page)": "https://health.rautamaimun.gov.np/",
+      "Cluster Impressions (28d)": 0,
+      "Current Best Pos": "",
+      "Est. Click Uplift/Mo": 20,
+      "Content Angle & Structure": "Foundational topical authority blog (1,000+ words) with internal links to https://health.rautamaimun.gov.np/ + FAQPage Schema. (Keep public health guidance accurate, clear, and aligned with Ministry of Health and Population Nepal.)",
+      "Status": "IDEA / GROWTH"
+    }
+  ]
+}

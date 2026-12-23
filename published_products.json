@@ -1,0 +1,41 @@
+{
+  "published_urls": [
+    "https://health.rautamaimun.gov.np/health-institutions",
+    "https://health.rautamaimun.gov.np/organizational-structure",
+    "https://health.rautamaimun.gov.np/leadership",
+    "https://health.rautamaimun.gov.np/services",
+    "https://health.rautamaimun.gov.np/doctors"
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "name": "Rautamai Health Section",
+      "file": "products/health-institutions.md",
+      "url": "https://health.rautamaimun.gov.np/health-institutions"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Rautamai Health Section",
+      "file": "products/organizational-structure.md",
+      "url": "https://health.rautamaimun.gov.np/organizational-structure"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Rautamai Health Section",
+      "file": "products/leadership.md",
+      "url": "https://health.rautamaimun.gov.np/leadership"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Rautamai Health Section",
+      "file": "products/services.md",
+      "url": "https://health.rautamaimun.gov.np/services"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Rautamai Health Section",
+      "file": "products/doctors.md",
+      "url": "https://health.rautamaimun.gov.np/doctors"
+    }
+  ]
+}

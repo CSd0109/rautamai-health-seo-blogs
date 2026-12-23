@@ -1,4 +1,4 @@
-name: Daily SEO Blog Publisher (1 Post / Day — 8 AM NPT)
+name: Daily SEO Blog & 5 Products Publisher (8 AM NPT)
 
 on:
   schedule:
@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 jobs:
-  publish-daily-blog:
+  publish-daily-content:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -21,13 +21,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate and publish 1 new SEO blog post
+      - name: Install scraper dependencies
+        run: pip install -q requests beautifulsoup4
+
+      - name: Publish 1 new pillar SEO blog guide
         run: python3 scripts/publish_daily_blog.py
 
-      - name: Commit and push new daily blog post
+      - name: Scrape & publish 5 new real product/service SEO blogs
+        run: python3 scripts/publish_daily_products.py --count 5
+
+      - name: Commit and push daily SEO blogs & product guides
         run: |
           git config user.name "SEO Blog Automation Bot"
           git config user.email "seo-bot@users.noreply.github.com"
-          git add blogs/ README.md published_log.json
-          git diff --cached --quiet || git commit -m "content: publish daily SEO blog guide ($(date -u +%Y-%m-%d))"
+          git add blogs/ products/ PRODUCTS_INDEX.md README.md published_log.json published_products.json
+          git diff --cached --quiet || git commit -m "content: publish 5 product SEO blogs + 1 guide ($(date -u +%Y-%m-%d))"
           git push

@@ -1,0 +1,14 @@
+{
+  "repo": "rautamai-health-seo-blogs",
+  "cron": "25 2 * * *",
+  "brand": "Rautamai Rural Municipality Health Section",
+  "subtitle": "Public Health Services & Citizen Resource Guides",
+  "site_url": "https://health.rautamaimun.gov.np/",
+  "sitemap_url": "https://health.rautamaimun.gov.np/sitemap.xml",
+  "url_filter": "",
+  "niche_type": "public_health",
+  "location": "Rautamai Rural Municipality, Udayapur, Nepal",
+  "delivery_note": "Free basic public health services, maternal checkups & childhood immunizations available across all Rautamai ward health posts.",
+  "disclaimer": "For urgent medical symptoms, visit your nearest ward health post or hospital immediately.",
+  "count_per_day": 5
+}

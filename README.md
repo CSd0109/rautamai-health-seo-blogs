@@ -1,30 +1,29 @@
-# Rautamai Rural Municipality Health Section — Public Health Services & Citizen Health Information Guides
+# Rautamai Rural Municipality Health Section — Public Health Services & Citizen Resource Guides
 
 Official Website: **[https://health.rautamaimun.gov.np/](https://health.rautamaimun.gov.np/)**
 
-This open documentation repository hosts structured, Nepal-focused guides, comparison tables, FAQs, and JSON-LD schema resources built from real search insights for **Rautamai Rural Municipality Health Section**.
+Automated daily SEO content & product guide repository for **Rautamai Rural Municipality Health Section** — publishing **5 real product guides + 1 pillar SEO blog every day at 8:00 AM Nepal Time**.
 
 ---
 
-## Published SEO Guides (`blogs/`)
+## Latest Product SEO Guides (5 live — [View Full Index](./PRODUCTS_INDEX.md))
 
-| Guide Title | Primary Topic | Read Guide |
-|---|---|---|
-| **Rautamai Rural Municipality Health Services, Ward Health Posts & Citizen Guide** | `rautamai rural municipality` | [Read Markdown](./blogs/rautamai-rural-municipality-public-health-services-guide.md) |
-
----
-
-## Upcoming Content Roadmap
-
-See [`BLOG_ROADMAP.md`](./BLOG_ROADMAP.md) and [`blog_queue.json`](./blog_queue.json) for the full prioritized content plan.
-
-| # | Target Topic | Official Resource Page |
-|---:|---|---|
-| 1 | `rautamai rural municipality` | [https://health.rautamaimun.gov.np/](https://health.rautamaimun.gov.np/) |
-| 2 | `rautamai rural municipality health services` | [https://health.rautamaimun.gov.np/services](https://health.rautamaimun.gov.np/services) |
-| 3 | `rautamai health institutions and ward health posts` | [https://health.rautamaimun.gov.np/health-institutions](https://health.rautamaimun.gov.np/health-institutions) |
-| 4 | `maternal and child immunization schedule nepal` | [https://health.rautamaimun.gov.np/](https://health.rautamaimun.gov.np/) |
+| Date | Product | Price in Nepal | Guide | Official Page |
+|---|---|---|---|---|
+| 2026-12-23 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/doctors.md) | [Order / View ↗](https://health.rautamaimun.gov.np/doctors) |
+| 2026-12-23 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/health-institutions.md) | [Order / View ↗](https://health.rautamaimun.gov.np/health-institutions) |
+| 2026-12-23 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/leadership.md) | [Order / View ↗](https://health.rautamaimun.gov.np/leadership) |
+| 2026-12-23 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/organizational-structure.md) | [Order / View ↗](https://health.rautamaimun.gov.np/organizational-structure) |
+| 2026-12-23 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/services.md) | [Order / View ↗](https://health.rautamaimun.gov.np/services) |
 
 ---
 
-Visit **[Rautamai Rural Municipality Health Section](https://health.rautamaimun.gov.np/)** for official product details, updated services, and direct inquiries.
+## Pillar Buying Guides & Blogs (1 live in `blogs/`)
+
+| Date | Guide Title | Primary Keyword | Read |
+|---|---|---|---|
+| 2026-12-22 | **Rautamai Rural Municipality Health Services, Ward Health Posts & Citizen Guide** | `rautamai rural municipality` | [Read Guide](./blogs/rautamai-rural-municipality-public-health-services-guide.md) |
+
+---
+
+Visit **[Rautamai Rural Municipality Health Section](https://health.rautamaimun.gov.np/)** for live inventory, verified Nepal pricing, and direct inquiries.

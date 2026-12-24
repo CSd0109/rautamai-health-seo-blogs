@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **Rautamai Rural Muni
 
 ---
 
-## Latest Product SEO Guides (10 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (15 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2026-12-24 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/announcements.md) | [Order / View ↗](https://health.rautamaimun.gov.np/announcements) |
+| 2026-12-24 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/appointment.md) | [Order / View ↗](https://health.rautamaimun.gov.np/appointment) |
+| 2026-12-24 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/fchv.md) | [Order / View ↗](https://health.rautamaimun.gov.np/fchv) |
+| 2026-12-24 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/news.md) | [Order / View ↗](https://health.rautamaimun.gov.np/news) |
+| 2026-12-24 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/price-list.md) | [Order / View ↗](https://health.rautamaimun.gov.np/price-list) |
 | 2026-12-23 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/bulletins.md) | [Order / View ↗](https://health.rautamaimun.gov.np/bulletins) |
 | 2026-12-23 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/doctors.md) | [Order / View ↗](https://health.rautamaimun.gov.np/doctors) |
 | 2026-12-23 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/free-medicines.md) | [Order / View ↗](https://health.rautamaimun.gov.np/free-medicines) |
@@ -23,10 +28,11 @@ Automated daily SEO content & product guide repository for **Rautamai Rural Muni
 
 ---
 
-## Pillar Buying Guides & Blogs (2 live in `blogs/`)
+## Pillar Buying Guides & Blogs (3 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-24 | **Rautamai Health Institutions And Ward Health Posts: Public Health Services, Ward Facilities & Citizen Guide** | `rautamai health institutions and ward health posts` | [Read Guide](./blogs/rautamai-health-institutions-and-ward-health-posts.md) |
 | 2026-12-23 | **Rautamai Rural Municipality Health Services: Public Health Services, Ward Facilities & Citizen Guide** | `rautamai rural municipality health services` | [Read Guide](./blogs/rautamai-rural-municipality-health-services.md) |
 | 2026-12-22 | **Rautamai Rural Municipality Health Services, Ward Health Posts & Citizen Guide** | `rautamai rural municipality` | [Read Guide](./blogs/rautamai-rural-municipality-public-health-services-guide.md) |
 

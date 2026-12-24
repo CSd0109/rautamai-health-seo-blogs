@@ -9,7 +9,12 @@
     "https://health.rautamaimun.gov.np/hmis-tools",
     "https://health.rautamaimun.gov.np/bulletins",
     "https://health.rautamaimun.gov.np/meetings",
-    "https://health.rautamaimun.gov.np/important-links"
+    "https://health.rautamaimun.gov.np/important-links",
+    "https://health.rautamaimun.gov.np/appointment",
+    "https://health.rautamaimun.gov.np/price-list",
+    "https://health.rautamaimun.gov.np/announcements",
+    "https://health.rautamaimun.gov.np/news",
+    "https://health.rautamaimun.gov.np/fchv"
   ],
   "history": [
     {
@@ -71,6 +76,36 @@
       "name": "Rautamai Health Section",
       "file": "products/important-links.md",
       "url": "https://health.rautamaimun.gov.np/important-links"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Rautamai Health Section",
+      "file": "products/appointment.md",
+      "url": "https://health.rautamaimun.gov.np/appointment"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Rautamai Health Section",
+      "file": "products/price-list.md",
+      "url": "https://health.rautamaimun.gov.np/price-list"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Rautamai Health Section",
+      "file": "products/announcements.md",
+      "url": "https://health.rautamaimun.gov.np/announcements"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Rautamai Health Section",
+      "file": "products/news.md",
+      "url": "https://health.rautamaimun.gov.np/news"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Rautamai Health Section",
+      "file": "products/fchv.md",
+      "url": "https://health.rautamaimun.gov.np/fchv"
     }
   ]
 }

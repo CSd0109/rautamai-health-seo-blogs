@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **Rautamai Rural Muni
 
 ---
 
-## Latest Product SEO Guides (15 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (20 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2026-12-25 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/1.md) | [Order / View ↗](https://health.rautamaimun.gov.np/ward/1) |
+| 2026-12-25 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/2.md) | [Order / View ↗](https://health.rautamaimun.gov.np/ward/2) |
+| 2026-12-25 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/3.md) | [Order / View ↗](https://health.rautamaimun.gov.np/ward/3) |
+| 2026-12-25 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/health-videos.md) | [Order / View ↗](https://health.rautamaimun.gov.np/health-videos) |
+| 2026-12-25 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/laws.md) | [Order / View ↗](https://health.rautamaimun.gov.np/laws) |
 | 2026-12-24 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/announcements.md) | [Order / View ↗](https://health.rautamaimun.gov.np/announcements) |
 | 2026-12-24 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/appointment.md) | [Order / View ↗](https://health.rautamaimun.gov.np/appointment) |
 | 2026-12-24 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/fchv.md) | [Order / View ↗](https://health.rautamaimun.gov.np/fchv) |
@@ -28,10 +33,11 @@ Automated daily SEO content & product guide repository for **Rautamai Rural Muni
 
 ---
 
-## Pillar Buying Guides & Blogs (3 live in `blogs/`)
+## Pillar Buying Guides & Blogs (4 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-25 | **Maternal And Child Immunization Schedule Nepal: Public Health Services, Ward Facilities & Citizen Guide** | `maternal and child immunization schedule nepal` | [Read Guide](./blogs/maternal-and-child-immunization-schedule-nepal.md) |
 | 2026-12-24 | **Rautamai Health Institutions And Ward Health Posts: Public Health Services, Ward Facilities & Citizen Guide** | `rautamai health institutions and ward health posts` | [Read Guide](./blogs/rautamai-health-institutions-and-ward-health-posts.md) |
 | 2026-12-23 | **Rautamai Rural Municipality Health Services: Public Health Services, Ward Facilities & Citizen Guide** | `rautamai rural municipality health services` | [Read Guide](./blogs/rautamai-rural-municipality-health-services.md) |
 | 2026-12-22 | **Rautamai Rural Municipality Health Services, Ward Health Posts & Citizen Guide** | `rautamai rural municipality` | [Read Guide](./blogs/rautamai-rural-municipality-public-health-services-guide.md) |

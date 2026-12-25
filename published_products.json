@@ -14,7 +14,12 @@
     "https://health.rautamaimun.gov.np/price-list",
     "https://health.rautamaimun.gov.np/announcements",
     "https://health.rautamaimun.gov.np/news",
-    "https://health.rautamaimun.gov.np/fchv"
+    "https://health.rautamaimun.gov.np/fchv",
+    "https://health.rautamaimun.gov.np/laws",
+    "https://health.rautamaimun.gov.np/health-videos",
+    "https://health.rautamaimun.gov.np/ward/1",
+    "https://health.rautamaimun.gov.np/ward/2",
+    "https://health.rautamaimun.gov.np/ward/3"
   ],
   "history": [
     {
@@ -106,6 +111,36 @@
       "name": "Rautamai Health Section",
       "file": "products/fchv.md",
       "url": "https://health.rautamaimun.gov.np/fchv"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Rautamai Health Section",
+      "file": "products/laws.md",
+      "url": "https://health.rautamaimun.gov.np/laws"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Rautamai Health Section",
+      "file": "products/health-videos.md",
+      "url": "https://health.rautamaimun.gov.np/health-videos"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Rautamai Health Section",
+      "file": "products/1.md",
+      "url": "https://health.rautamaimun.gov.np/ward/1"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Rautamai Health Section",
+      "file": "products/2.md",
+      "url": "https://health.rautamaimun.gov.np/ward/2"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Rautamai Health Section",
+      "file": "products/3.md",
+      "url": "https://health.rautamaimun.gov.np/ward/3"
     }
   ]
 }

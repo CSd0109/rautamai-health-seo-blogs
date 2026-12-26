@@ -1,9 +1,14 @@
-# Rautamai Rural Municipality Health Section — Complete SEO Product Guides Index (20 Products)
+# Rautamai Rural Municipality Health Section — Complete SEO Product Guides Index (25 Products)
 
 Official Store: **[https://health.rautamaimun.gov.np/](https://health.rautamaimun.gov.np/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-26 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/4.md) | [View Product ↗](https://health.rautamaimun.gov.np/ward/4) |
+| 2026-12-26 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/5.md) | [View Product ↗](https://health.rautamaimun.gov.np/ward/5) |
+| 2026-12-26 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/6.md) | [View Product ↗](https://health.rautamaimun.gov.np/ward/6) |
+| 2026-12-26 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/7.md) | [View Product ↗](https://health.rautamaimun.gov.np/ward/7) |
+| 2026-12-26 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/8.md) | [View Product ↗](https://health.rautamaimun.gov.np/ward/8) |
 | 2026-12-25 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/1.md) | [View Product ↗](https://health.rautamaimun.gov.np/ward/1) |
 | 2026-12-25 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/2.md) | [View Product ↗](https://health.rautamaimun.gov.np/ward/2) |
 | 2026-12-25 | **Rautamai Health Section** | Check live price on website | [Read Guide](./products/3.md) | [View Product ↗](https://health.rautamaimun.gov.np/ward/3) |

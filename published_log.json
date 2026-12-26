@@ -1,13 +1,14 @@
 {
   "published": [
     "maternal-and-child-immunization-schedule-nepal",
+    "rautamai",
     "rautamai-health-institutions-and-ward-health-posts",
     "rautamai-rural-municipality-health-services",
     "rautamai-rural-municipality-public-health-services-guide"
   ],
   "last_published": {
-    "date": "2026-12-25",
-    "file": "blogs/maternal-and-child-immunization-schedule-nepal.md",
-    "keyword": "maternal and child immunization schedule nepal"
+    "date": "2026-12-26",
+    "file": "blogs/rautamai.md",
+    "keyword": "rautamai"
   }
 }

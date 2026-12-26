@@ -19,7 +19,12 @@
     "https://health.rautamaimun.gov.np/health-videos",
     "https://health.rautamaimun.gov.np/ward/1",
     "https://health.rautamaimun.gov.np/ward/2",
-    "https://health.rautamaimun.gov.np/ward/3"
+    "https://health.rautamaimun.gov.np/ward/3",
+    "https://health.rautamaimun.gov.np/ward/4",
+    "https://health.rautamaimun.gov.np/ward/5",
+    "https://health.rautamaimun.gov.np/ward/6",
+    "https://health.rautamaimun.gov.np/ward/7",
+    "https://health.rautamaimun.gov.np/ward/8"
   ],
   "history": [
     {
@@ -141,6 +146,36 @@
       "name": "Rautamai Health Section",
       "file": "products/3.md",
       "url": "https://health.rautamaimun.gov.np/ward/3"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Rautamai Health Section",
+      "file": "products/4.md",
+      "url": "https://health.rautamaimun.gov.np/ward/4"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Rautamai Health Section",
+      "file": "products/5.md",
+      "url": "https://health.rautamaimun.gov.np/ward/5"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Rautamai Health Section",
+      "file": "products/6.md",
+      "url": "https://health.rautamaimun.gov.np/ward/6"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Rautamai Health Section",
+      "file": "products/7.md",
+      "url": "https://health.rautamaimun.gov.np/ward/7"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Rautamai Health Section",
+      "file": "products/8.md",
+      "url": "https://health.rautamaimun.gov.np/ward/8"
     }
   ]
 }

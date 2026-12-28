@@ -33,10 +33,11 @@ Automated daily SEO content & product guide repository for **Rautamai Rural Muni
 
 ---
 
-## Pillar Buying Guides & Blogs (6 live in `blogs/`)
+## Pillar Buying Guides & Blogs (7 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-28 | **National Childhood Immunization Vaccine Schedule Nepal: Public Health Services & Citizen Guide** | `national childhood immunization vaccine schedule nepal` | [Read Guide](./blogs/national-childhood-immunization-vaccine-schedule-nepal.md) |
 | 2026-12-27 | **Maternal Antenatal Care Anc Checkup Schedule Nepal: Public Health Services & Citizen Guide** | `maternal antenatal care anc checkup schedule nepal` | [Read Guide](./blogs/maternal-antenatal-care-anc-checkup-schedule-nepal.md) |
 | 2026-12-26 | **Rautamai: Public Health Services & Citizen Guide** | `rautamai` | [Read Guide](./blogs/rautamai.md) |
 | 2026-12-25 | **Maternal And Child Immunization Schedule Nepal: Public Health Services, Ward Facilities & Citizen Guide** | `maternal and child immunization schedule nepal` | [Read Guide](./blogs/maternal-and-child-immunization-schedule-nepal.md) |

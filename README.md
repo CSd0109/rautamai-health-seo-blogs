@@ -33,10 +33,11 @@ Automated daily SEO content & product guide repository for **Rautamai Rural Muni
 
 ---
 
-## Pillar Buying Guides & Blogs (8 live in `blogs/`)
+## Pillar Buying Guides & Blogs (9 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-30 | **Dengue Fever Symptoms And Mosquito Prevention Rautamai: Public Health Services & Citizen Guide** | `dengue fever symptoms and mosquito prevention rautamai` | [Read Guide](./blogs/dengue-fever-symptoms-and-mosquito-prevention-rautamai.md) |
 | 2026-12-29 | **Safe Drinking Water And Diarrhea Prevention Monsoon Guide: Public Health Services & Citizen Guide** | `safe drinking water and diarrhea prevention monsoon guide` | [Read Guide](./blogs/safe-drinking-water-and-diarrhea-prevention-monsoon-guide.md) |
 | 2026-12-28 | **National Childhood Immunization Vaccine Schedule Nepal: Public Health Services & Citizen Guide** | `national childhood immunization vaccine schedule nepal` | [Read Guide](./blogs/national-childhood-immunization-vaccine-schedule-nepal.md) |
 | 2026-12-27 | **Maternal Antenatal Care Anc Checkup Schedule Nepal: Public Health Services & Citizen Guide** | `maternal antenatal care anc checkup schedule nepal` | [Read Guide](./blogs/maternal-antenatal-care-anc-checkup-schedule-nepal.md) |
